@@ -233,7 +233,7 @@
           },
           "window_drag": true,
           "content": {
-            "mod": "zh-sheet-side",
+            "mod": "paper-side",
             "props": {
               "part": "top"
             }
@@ -257,7 +257,7 @@
               },
               "min": 90,
               "content": {
-                "mod": "zh-sheet-side",
+                "mod": "paper-side",
                 "props": {
                   "part": "spaces"
                 }
@@ -283,7 +283,7 @@
             "px": 32
           },
           "content": {
-            "mod": "zh-sheet-side",
+            "mod": "paper-side",
             "props": {
               "part": "foot"
             }
@@ -357,7 +357,7 @@
                       "lone": true,
                       "header": {
                         "content": {
-                          "mod": "zh-sheet-pane"
+                          "mod": "paper-pane"
                         },
                         "program_background": true,
                         "height": 32

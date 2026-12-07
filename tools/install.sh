@@ -21,5 +21,6 @@ for m in paper-projects paper-tabs; do rsync -a --delete --exclude gpui-kit.d.ts
 jq '."layout:paper" = ((."layout:paper" // {}) + {"ctrl-shift-o": "mod.open:paper-projects", "ctrl-shift-k": "mod.open:zh-picker"})' "$H/keys.json" > "$H/keys.json.tmp" && mv "$H/keys.json.tmp" "$H/keys.json"
 # 中文版內建模組（Herdr 更新後重跑會重新產生）
 python3 -I "$root/tools/zh.py" | tail -2
+python3 -I "$root/tools/paper_patch.py"
 touch "$H/mods/paper-agents/main.js"
 for m in paper-agents paper-projects paper-tabs; do herdr-app check "$H/mods/$m" | tail -1; done

@@ -16,6 +16,7 @@ Herdr 桌面版的自製版型「紙雕燈箱」：側欄的 agent 以多層紙�
 - `mod/paper-projects/`：開專案面板（側欄「＋ 開專案」或 Ctrl+Shift+O）：列出 `~/.config/herdr-app/paper-roots.json` 設定的根目錄底下的專案，說明取自根目錄 CLAUDE.md 的表格或專案自己的 CLAUDE/AGENTS/README；底部「選其他資料夾…」會記住選過的；可直接帶 Claude/Codex/agy 開
 - `mod/paper-tabs/`：分頁列（由 sheet-tabs 複製）：風琴摺紙帶底紋（strip.svg）、摺紙標籤＋摺角（fold.svg）、分頁上的角色依狀態換圖
 - `tools/zh.py`：把 Herdr 內建模組複製成 `zh-*` 並換成繁體中文（對照表在檔案裡）；Herdr 更新後重跑 `tools/install.sh` 即可同步。設定與歡迎畫面是 Herdr 本體的，無法中文化
+- `tools/paper_patch.py`：從中文版內建模組再產生摺紙風格的 `paper-side`（工作區清單：摺紙標籤、紙條標題）與 `paper-pane`（窗格標題列：風琴摺底紋＋摺紙名牌＋角色）；原文對不上時會報錯
 - `layout/paper.json`：版型（由內建 main 改出：側欄 320px、背景圖、Agents 區換成 paper-agents）
 - `themes-paper-lantern.json`：深靛藍＋暖橘佈景
 - `raw/`：codex 生圖原檔與 prompt；`tools/gen.sh` 生一張、`tools/states.sh` 依閒置圖產狀態圖 prompt

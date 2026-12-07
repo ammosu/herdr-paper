@@ -36,6 +36,8 @@ PHRASES = {
         '子模組 ${this.unpushed.join(", ")} 有尚未推送的提交，將會遺失。',
     'This worktree is locked: ': '這個工作樹已鎖定：',
     'Commit failed: ': '提交失敗：',
+    'Zoomed · ${all.filter(o => o.tab === p.tab).length} panes': '已放大・${all.filter(o => o.tab === p.tab).length} 個窗格',
+    '`${needs} ${needs === 1 ? "needs" : "need"} you`': '`${needs} 個等你回覆`',
     'Agents show up here once they report their status.': 'AI 代理回報狀態後會出現在這裡。',
     'Agents stop when you disconnect. Click for the fix.': '中斷連線時 AI 代理會停止。點一下看解法。',
     'Binary file changed': '二進位檔已變更',
@@ -107,7 +109,7 @@ WORDS = {
     "Show sidebar": "顯示側欄",
     "branch name": "分支名稱", "esc close": "Esc 關閉", "filter worktrees": "篩選工作樹",
     "main checkout": "主要 checkout", "needs you": "等你回覆", "new space": "新工作區",
-    "new tab": "新分頁", "not installed": "未安裝",
+    "new tab": "新分頁", "not installed": "未安裝", "terminal": "終端機",
 }
 
 
