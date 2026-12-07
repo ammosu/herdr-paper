@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "title": "開專案",
+  "overlay": { "kind": "popup", "at": "top", "offset": 40, "width": 720, "height": 0.8 },
+  "palette": [{ "title": "開專案", "command": "mod.open", "args": { "name": "paper-projects" }, "words": "project folder space 專案" }]
+}

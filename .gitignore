@@ -1,0 +1,5 @@
+raw/*.log
+raw/*.status
+raw/queue*.log
+__pycache__/
+mod/paper-tabs/assets.js
